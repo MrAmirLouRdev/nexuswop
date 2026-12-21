@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+*.zip
+.env*
+!.env.example
+.aistudio/
+data/
+_private_backup/
+_private_backup*/
+public/assets/aistudio/

@@ -1,0 +1,6 @@
+{
+  "name": "WOP War Bot Command",
+  "description": "Persian Telegram strategy war game bot backend with owner/admin panels, country & city management, 00:00 auto-backup, and interactive Telegram simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
